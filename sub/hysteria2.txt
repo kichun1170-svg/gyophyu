@@ -1,2 +1,2 @@
-hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?insecure=0&sni=fiproxy1.lockdwn.com&obfs=salamander&obfs-password=uw9b2qq5rx#Telegram%3A%40v2rayng3
-hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR-%F0%9F%9A%80%40VPNine1
+hysteria2://eb2c21bf-ac84-442e-8869-c0f208ef9a4c@135.126.18.11:8443?sni=fr.static-s3.org#%F0%9F%87%AB%F0%9F%87%B7FR_3%7C1.8MB/s
+hysteria2://capadm541bb988@89.163.239.238:443?insecure=1&sni=vpn.local&obfs=salamander&obfs-password=salamander#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD%20%7C%20DEU%20%2313
